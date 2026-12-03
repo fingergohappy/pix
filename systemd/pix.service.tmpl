@@ -1,0 +1,11 @@
+[Unit]
+Description=pix Shared Multi-Agent Image Gallery Server
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=@PROJECT_DIR@
+ExecStart=@NODE_BIN@ @PROJECT_DIR@/dist/daemon.js
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=10

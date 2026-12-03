@@ -1,0 +1,51 @@
+{
+  "name": "@fingergohappy/pix",
+  "version": "0.1.0",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "description": "Cross-platform shared multi-agent image gallery server (Node + TypeScript, zero runtime deps, SSE, CLI + Agent Skill).",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fingergohappy/pix.git"
+  },
+  "homepage": "https://github.com/fingergohappy/pix#readme",
+  "bugs": {
+    "url": "https://github.com/fingergohappy/pix/issues"
+  },
+  "keywords": [
+    "image-gallery",
+    "cli",
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "sse",
+    "viewer"
+  ],
+  "files": [
+    "bin/",
+    "dist/",
+    "skills/",
+    "systemd/",
+    "README.md",
+    "LICENSE"
+  ],
+  "bin": {
+    "pix": "./bin/pix"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepare": "node scripts/build.mjs",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "test": "node test/integration.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}

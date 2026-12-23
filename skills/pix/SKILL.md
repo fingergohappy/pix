@@ -1,6 +1,7 @@
 ---
 name: pix
-description: Show images to the user through the shared multi-agent browser gallery (`pix` CLI, HTTP on 0.0.0.0 with real-time SSE, multi-agent tabs, long-image scrolling, light/dark theme, one-click copy of image names). Use whenever you are about to show, hand over, or point the user at images — screenshots, rendered charts, generated pictures, before/after comparisons, "给我看看截图", "发图看看", "show me the screenshot", "let me see the images" — instead of printing local file paths.
+description: |
+  Show images to the user in the shared browser gallery (`pix` CLI) instead of printing local paths. Use whenever you hand over screenshots, charts, generated pictures or comparisons, or the user says "给我看看截图", "发图看看", "show me the screenshot".
 ---
 
 # pix: shared multi-agent image gallery
